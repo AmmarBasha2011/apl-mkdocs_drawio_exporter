@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_drawio_exporter",
+  "package": "mkdocs-drawio-exporter",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_drawio_exporter للغة APL",
+  "description": "مكتبة mkdocs_drawio_exporter للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_drawio_exporter.",
+  "entry": "mkdocs_drawio_exporter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-drawio-exporter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_drawio_exporter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_drawio_exporter"
+}
